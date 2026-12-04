@@ -1,6 +1,6 @@
 # IMDS Audit Skill — IMDS 材料数据审核技能
 
-<!-- 发布后替换为本仓库地址：[![skills.sh](https://skills.sh/b/<owner>/imds-audit)](https://skills.sh) -->
+[![skills.sh](https://skills.sh/b/Stephonchan11/imds-audit)](https://skills.sh/Stephonchan11/imds-audit)
 
 给 AI agent 用的 IMDS（International Material Data System）全链路审核规程 + 机检工具：从供应商申报把关、来料查验、组件组装，到提交前自检与客户退回闭环。方法论提炼自真实项目的多轮客户退单与整改实战（含一次审核方漏检的复盘），全文脱敏，不含任何具体项目、客户与供应商信息。适用于负责 IMDS 申报的供应商质量、材料合规与项目管理人员，及其使用的各类 agent（Claude Code、Codex、Muse 等支持 Agent Skills 标准的工具）。
 
